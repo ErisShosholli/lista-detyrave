@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block content %}
+  <h1>Lista e detyrave</h1>
+
+  <form class="forma" action="{{ url_for('shto') }}" method="post">
+    <input name="teksti" placeholder="p.sh. Mëso për testin"
+           maxlength="100" required>
+    <button type="submit">Shto</button>
+  </form>
+
+  <ul class="detyrat">
+    {% for d in detyrat %}
+      <li class="{{ 'kryer' if d.kryer }}">
+        <span>{{ d.teksti }}</span>
+        <form action="{{ url_for('kryej', detyra_id=d.id) }}" method="post">
+          <button class="dyte">✓</button>
+        </form>
+        <form action="{{ url_for('fshi', detyra_id=d.id) }}" method="post">
+          <button class="dyte">Fshi</button>
+        </form>
+      </li>
+    {% else %}
+      <li>Nuk ke asnjë detyrë. Shto të parën!</li>
+    {% endfor %}
+  </ul>
+{% endblock %}

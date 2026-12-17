@@ -1,0 +1,61 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #eef2ff;
+  color: #0b1f4b;
+}
+
+.kartela {
+  max-width: 520px;
+  margin: 48px auto;
+  padding: 28px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(11, 31, 75, 0.12);
+}
+
+h1 { margin-top: 0; }
+
+.forma { display: flex; gap: 8px; }
+
+.forma input {
+  flex: 1;
+  padding: 10px 12px;
+  font-size: 16px;
+  border: 2px solid #c7d0ea;
+  border-radius: 8px;
+}
+
+button {
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 8px;
+  background: #e0115f;
+  color: white;
+  cursor: pointer;
+}
+
+button.dyte { background: #e3e8f7; color: #0b1f4b; }
+
+.detyrat { list-style: none; padding: 0; }
+
+.detyrat li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 0;
+  border-bottom: 1px solid #e3e8f7;
+}
+
+.detyrat li span { flex: 1; }
+.detyrat form { margin: 0; }
+
+.kryer span { text-decoration: line-through; opacity: 0.5; }
+
+.mesazh {
+  background: #ffe3ec;
+  padding: 8px 12px;
+  border-radius: 8px;
+}
